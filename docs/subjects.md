@@ -4,25 +4,65 @@ Kyle Alexander Steen · Founder and original research author · AI-assisted draf
 
 This working index organizes a community shade project. Each discipline supplies one question. The questions are proposals for investigation. No field results are claimed.
 
-| Subject | Question |
-|---|---|
-| Formal Sciences | Does the winning site change when ties are resolved differently? |
-| Physical Sciences | How much sunlight reaches the waiting area at peak use? |
-| Life Sciences | Which native trees can survive at the selected site? |
-| Health Sciences | Who cannot use the proposed shade? |
-| Engineering and Technology | Does the shadow fall where people wait? |
-| Computer and Information Sciences | Do old map records change site selection? |
-| Social Sciences | Whose priorities disappear in an average score? |
-| Business and Economic Sciences | When does maintenance reverse a low initial cost advantage? |
-| Law and Governance | Can residents challenge a siting decision without disclosing identity? |
-| Humanities | Which gathering places are missing from official maps? |
-| Language and Communication | Do translated shade maps lead to the same destination? |
-| Arts and Creative Expression | Can users distinguish current shade from planned shade? |
-| Education and Learning Sciences | Can learners predict afternoon shade on an unfamiliar block? |
-| Environmental Sciences | Does the coolest pavement coincide with the busiest waiting area? |
-| Earth, Space, and Planetary Sciences | Does seasonal sun angle move the shadow off the bench? |
-| Human Development and Civilization | Can a slower walker reach each shaded rest point? |
-| Security and Protection Sciences | Does a canopy obstruct accessible routes or exits? |
-| Transportation and Infrastructure | Which stops have the most unshaded waiting time? |
-| Agriculture, Food, and Resource Sciences | How much irrigation supports usable shade over time? |
-| Meta-Knowledge Sciences | Do apparently independent maps share a source? |
+| Subject | Named alchemy | Question |
+|---|---|---|
+| Formal Sciences | Formal Sciences Alchemy | Does the winning site change when ties are resolved differently? |
+| Physical Sciences | Physical Sciences Alchemy | How much sunlight reaches the waiting area at peak use? |
+| Life Sciences | Life Sciences Alchemy | Which native trees can survive at the selected site? |
+| Health Sciences | Health Sciences Alchemy | Who cannot use the proposed shade? |
+| Engineering and Technology | Engineering and Technology Alchemy | Does the shadow fall where people wait? |
+| Computer and Information Sciences | Computer and Information Sciences Alchemy | Do old map records change site selection? |
+| Social Sciences | Social Sciences Alchemy | Whose priorities disappear in an average score? |
+| Business and Economic Sciences | Business and Economic Sciences Alchemy | When does maintenance reverse a low initial cost advantage? |
+| Law and Governance | Law and Governance Alchemy | Can residents challenge a siting decision without disclosing identity? |
+| Humanities | Humanities Alchemy | Which gathering places are missing from official maps? |
+| Language and Communication | Language and Communication Alchemy | Do translated shade maps lead to the same destination? |
+| Arts and Creative Expression | Arts and Creative Expression Alchemy | Can users distinguish current shade from planned shade? |
+| Education and Learning Sciences | Education and Learning Sciences Alchemy | Can learners predict afternoon shade on an unfamiliar block? |
+| Environmental Sciences | Environmental Sciences Alchemy | Does the coolest pavement coincide with the busiest waiting area? |
+| Earth, Space, and Planetary Sciences | Earth, Space, and Planetary Sciences Alchemy | Does seasonal sun angle move the shadow off the bench? |
+| Human Development and Civilization | Human Development and Civilization Alchemy | Can a slower walker reach each shaded rest point? |
+| Security and Protection Sciences | Security and Protection Sciences Alchemy | Does a canopy obstruct accessible routes or exits? |
+| Transportation and Infrastructure | Transportation and Infrastructure Alchemy | Which stops have the most unshaded waiting time? |
+| Agriculture, Food, and Resource Sciences | Agriculture, Food, and Resource Sciences Alchemy | How much irrigation supports usable shade over time? |
+| Meta-Knowledge Sciences | Meta-Knowledge Sciences Alchemy | Do apparently independent maps share a source? |
+
+## Learning example: choices and changing evidence
+**Formal Sciences:** Two imaginary sites A and B have scores of 4 and 4. Maximizing score alone does not distinguish them. A declared tie rule can select either one, but does not prove its score is better. If the scores change to 5 and 2, the maximum-score choice becomes A regardless of the tie rule.
+
+**Computer and Information Sciences:** Distinguish when a map observation applies from when its correction is recorded. [Bitemporal data](https://www.ibm.com/docs/en/ias?topic=tables-bitemporal) provides a way of representing both application and recording history. For example, a correction learned later may change a retrospective view without changing what was known earlier. [Provenance](https://www.w3.org/TR/prov-overview/) helps describe where information comes from. A changed source should prompt review of dependent conclusions. This example is entirely hypothetical, not field research or a claim of operational software.
+
+## Letter, Symbol and Number Alchemy
+These proposed learning perspectives apply across all twenty subjects, without changing their disciplinary boundaries. Written forms represent language; a symbol can change meaning with context (such as "%" in a percentage versus a programming remainder expression); a number expresses a value distinct from how it is written. Preserve exact identifiers, explicit units and evidence context. For example, 1.0 and 1.00 express the same mathematical quantity while retaining different written representations. [Unicode normalization](https://www.unicode.org/reports/tr15/) explains canonical text representations. No claim of universal hidden meanings, field measurements, implemented public functionality or completion of the subjects.
+
+
+## Learning extension: multiple objectives and versioned observations
+**Formal Sciences — Decision Theory.** A choice dominates another if it is no worse on every stated objective and strictly better on at least one (with consistent objective directions). A finite nonempty feasible collection has at least one nondominated choice: repeatedly moving to a dominating choice cannot cycle, and must terminate. For strictly positive weights, a weighted-sum maximum cannot be dominated, since domination would strictly increase the sum. The converse is false: for two objectives to maximize, fictional choices (0,6), (2,2), and (6,0) are all nondominated. The middle choice scores 2(w1+w2), but one endpoint scores at least 3(w1+w2) for nonnegative weights not both zero. A weighted sum can therefore miss a legitimate trade-off. A frontier is a set for human review, not an automatic best decision. Relevant noncompensating feasibility and consent constraints apply first. See [MIT OpenCourseWare multi-objective optimization](https://live.ocw.mit.edu/courses/ids-338j-multidisciplinary-system-design-optimization-spring-2010/f091204b62ab5bb46825829fdedc66cd_MITESD_77S10_lec14.pdf).
+
+**Computer and Information Sciences — Database Systems.** When records have effective dates and recording revisions, first filter by both the intended date and the known-through revision; then choose the applicable version under explicitly defined ordering rules. For example, a map observation effective on day 4 and entered on revision 8 cannot appear in a day-4 query limited to revision 7. Identify missing or withdrawn evidence rather than replacing it silently with an older convenient result. Database reference constraints support structural consistency, not truth or permission. See [IBM bitemporal tables](https://www.ibm.com/docs/en/db2-warehouse?topic=tables-bitemporal). These abstract learning examples extend the two existing questions without claiming field measurements, actual systems, complete subject coverage or operational release.
+
+
+## Learning extension: crystal structure and energy
+**Physical Sciences — Crystallography.** Quartz is crystalline silicon dioxide, whereas a silicon crystal is made of silicon atoms. Material composition and arrangement are distinct. In a conventional diamond-cubic silicon cell there are eight atoms; if its side length is a and molar mass is M, the idealized mass per cubic-cell volume is 8M/(N_A a³). Atoms near edges share with neighboring cells; repeating cell geometry does not mean every real specimen is defect-free. See [USGS quartz](https://www.usgs.gov/media/images/quartz), [NIST silicon reference material](https://www.nist.gov/publications/certification-srm-640f-line-position-and-line-shape-standard-powder-diffraction) and [BIPM SI constants](https://www.bipm.org/en/measurement-units/si-defining-constants/).
+
+**Engineering and Technology — Energy Engineering.** One watt is one joule per second; for known constant power, energy equals power multiplied by duration. An imaginary apparatus using 4 watts for 5 seconds consumes 20 joules; 8 watts for 3 seconds consumes 24 joules, despite finishing sooner. Real comparisons need trustworthy measurement, equivalent useful outputs, the relevant system boundary, uncertainty and safety. Physical materials and software structures are distinct; an organizational analogy is not a hardware capability. These learning examples establish no physical experiment, measured savings, subject completion or operational release.
+
+
+## Learning extension: regular software structures
+**Computer and Information Sciences — Algorithms and Data Structures.** A grid can be stored as a list of every vertex and adjacency or as a rule that generates neighbors within its boundaries. For example, in a rectangular grid, an orthogonal neighbor is one step away along a row or column, provided it remains within the grid. If both representations describe exactly the same graph, they have the same possible paths. See [NetworkX grid graphs](https://networkx.org/documentation/stable/reference/generated/networkx.generators.lattice.grid_2d_graph.html) and [Python graphlib](https://docs.python.org/3/library/graphlib.html).
+
+Repeated rules can save representation space, but reconstructing relationships takes work, irregular exceptions can erase savings, and corruption of a shared rule can affect many components. Test equivalence, boundaries, independent integrity and workload-specific resource use. A crystallography-inspired software pattern is an analogy, not physical crystallinity; memory or timing alone does not establish energy savings. This educational example is not an operational architecture, new capability or release.
+
+
+## Learning extension: semiconductor hardware and reliable memory
+**Physical Sciences / Engineering — Materials and electronics.** Silicon and quartz are distinct crystalline materials with different electrical properties. Semiconductor properties can be changed by introducing selected impurities. Crystal defects include missing atoms and line-like dislocations; a regular crystal is not a guarantee of dependable circuitry. See [MIT semiconductor introduction](https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/a37c73e7fcff4bcb5c5f1177e12d0891_MIT6_012F09_lec01.pdf) and [MIT point and line defects](https://ocw.mit.edu/courses/3-091sc-introduction-to-solid-state-chemistry-fall-2010/pages/crystalline-materials/19-point-and-line-defects/).
+
+**Computer Engineering.** SRAM and DRAM are volatile; flash retains data without power. Redundant code bits can help correct limited faults, but neither error correction nor nonvolatile storage guarantees accuracy, authorization or permanent recovery. For example, extended Hamming codes can correct one flipped bit and detect two; larger corruptions may be misinterpreted. See [MIT memory systems](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/) and [Wisconsin memory lectures](https://pages.cs.wisc.edu/~sohi/cs752/Spring2024/Slides/09_memory.pdf).
+
+**Energy Engineering.** Compare energy over equivalent verified work including applicable overhead, rather than equating less storage with less energy. Actual device temperatures depend on heat dissipation and surrounding hardware. See [DOE metering guide](https://betterbuildingsinitiative.energy.gov/sites/default/files/attachments/Data_Center_Metering_and_Resource_Guide.pdf) and [TI thermal metrics](https://www.ti.com/lit/an/spra953d/spra953d.pdf). These educational principles concern conventional civilian electronics; they establish no physical construction, energy savings, operational safety or release.
+
+
+## Learning extension: memory and reliable restoration
+**Computer and Information Sciences — Database Systems.** A backup preserves a recoverable representation of information at a particular state. Lossless compression can reconstruct the original bytes; repeated-block storage can avoid keeping multiple copies of identical blocks but may couple failures across versions. Compare exact reconstructed data and expected current state, rather than assuming that smaller storage or a valid historical copy is safer. SQLite distinguishes transactions and backup operations: [SQLite transactions](https://www.sqlite.org/transactional.html), [SQLite backup API](https://www.sqlite.org/backup.html).
+
+**Engineering — Reliability.** A verified backup does not automatically justify restoring obsolete access or superseded information. Keep current authorization, independent trusted reference, verification, validation and human acceptance distinct. Restoring a separate candidate is not the same as activating it. This educational explanation establishes no operational memory, security assurance, energy savings or release.
